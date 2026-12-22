@@ -1,0 +1,12 @@
+# Local/private files
+private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+~$*
+.DS_Store
+Thumbs.db
